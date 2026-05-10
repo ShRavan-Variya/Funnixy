@@ -63,8 +63,6 @@ const tickerPoints = [
 export function Footer() {
   return (
     <footer className="mt-16 bg-[var(--footer-background)] text-[var(--footer-foreground)]">
-
-      <FooterTicker items={tickerPoints} />
       <div className="footer-shell grid gap-y-11 py-11 md:grid-cols-2 md:gap-x-12 md:py-14 lg:grid-cols-[minmax(20rem,1.35fr)_minmax(9rem,0.72fr)_minmax(9rem,0.72fr)_minmax(10.5rem,0.82fr)] lg:gap-x-10 xl:grid-cols-[minmax(25rem,1.45fr)_minmax(10.5rem,0.7fr)_minmax(10.5rem,0.7fr)_minmax(12rem,0.82fr)] xl:gap-x-16">
         <div className="max-w-[34rem] md:col-span-2 lg:col-span-1">
           <div className="font-[var(--font-display)] text-[3rem] font-semibold leading-none tracking-[-0.035em] sm:text-[3.35rem] lg:text-[3.5rem]">
@@ -174,6 +172,8 @@ export function Footer() {
           </div>
         </div>
       </div>
+
+      <FooterTicker items={tickerPoints} />
 
       <div className="footer-shell flex flex-col gap-4 py-3 text-sm text-[var(--footer-muted)] md:flex-row md:items-center md:justify-between">
         <div className="flex flex-wrap items-center gap-5">
